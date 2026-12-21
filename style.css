@@ -388,12 +388,21 @@ th {
 }
 
 .accordion-panel {
-    overflow: hidden;
-    transition: max-height var(--transition-slow);
+    display: grid;
+    grid-template-rows: 1fr;
+    transition: grid-template-rows var(--transition-slow);
+}
+
+.accordion-panel[inert] {
+    grid-template-rows: 0fr;
 }
 
 .accordion-body {
-    padding-bottom: var(--space-5);
+    overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .accordion-panel, .accordion-icon { transition: none; }
 }
 
 .accordion-body p {
@@ -403,14 +412,14 @@ th {
     line-height: 1.75;
 }
 
-.accordion-body p:last-child { margin-bottom: 0; }
-
 .accordion-body ul,
 .accordion-body ol {
     font-size: var(--text-base);
     margin-bottom: var(--space-3);
     color: var(--text-secondary);
 }
+
+.accordion-body > :last-child { margin-bottom: var(--space-5); }
 
 .accordion-body a { color: var(--accent); }
 .accordion-body a:hover { color: var(--accent-hover); }
@@ -590,27 +599,6 @@ th {
     flex-shrink: 0;
 }
 
-.app-store-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    border: 1px solid var(--border-strong);
-    border-radius: var(--radius-sm);
-    padding: 6px var(--space-4);
-    font-family: 'Sora', sans-serif;
-    font-size: var(--text-xs);
-    font-weight: 400;
-    color: var(--text-muted);
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-    transition: border-color var(--transition-fast), color var(--transition-fast);
-}
-
-.app-store-btn:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-}
-
 .app-store-badge {
     display: inline-block;
     line-height: 0;
@@ -651,14 +639,20 @@ th {
         gap: var(--space-4);
     }
 
-    .app-actions {
-        align-items: center;
-        flex-direction: row-reverse;
-        justify-content: center;
-        width: 100%;
+    .app-actions { align-items: center; }
+    .app-links { justify-content: center; }
+
+    table { table-layout: fixed; }
+
+    th, td {
+        vertical-align: top;
+        padding-inline: var(--space-1);
+        overflow-wrap: anywhere;
     }
 
-    .app-links { justify-content: center; }
+    th:first-child, td:first-child { padding-left: 0; }
+    th:last-child, td:last-child { padding-right: 0; }
+    th:nth-child(2) { width: 38%; }
 
     .site-nav .nav-links { gap: var(--space-4); }
 

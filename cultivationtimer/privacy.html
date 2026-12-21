@@ -20,7 +20,7 @@
         </nav>
 
         <h1>Privacy Policy</h1>
-        <p class="meta">Cultivation Timer - Effective October 1, 2026</p>
+        <p class="meta">Cultivation Timer - Effective December 21, 2026</p>
 
         <nav class="toc" aria-label="Page contents">
             <span class="toc-label">On this page</span>
@@ -28,6 +28,7 @@
                 <li><a href="#introduction">Introduction</a></li>
                 <li><a href="#information-we-do-not-collect">Information We Do Not Collect</a></li>
                 <li><a href="#information-stored-on-your-device">Information Stored on Your Device</a></li>
+                <li><a href="#apple-health">Apple Health</a></li>
                 <li><a href="#support-emails">Support Emails</a></li>
                 <li><a href="#in-app-purchases-and-subscriptions">In-App Purchases and Subscriptions</a></li>
                 <li><a href="#third-party-services">Third-Party Services</a></li>
@@ -42,10 +43,11 @@
         </nav>
 
         <h2 id="introduction" class="section-heading">Introduction</h2>
-        <p>Cultivation Timer (&ldquo;the App&rdquo;) is developed and operated by Jason Perry (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). This Privacy Policy explains what information the App accesses, how it is stored, and what choices you have. We built Cultivation Timer with privacy as a core principle: your practice data stays local, and the App does not send your exercises, practice sets, sessions, targets, settings, or usage activity to us or to third-party analytics or advertising services. If you choose to contact support by email, your message and any included diagnostics are sent to the support address you choose to email.</p>
+        <p>Jason Perry (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) develops and operates Cultivation Timer (&ldquo;the App&rdquo;). We built Cultivation Timer with privacy as a core principle.</p>
+        <p>The App keeps your practice history on your device. It doesn&rsquo;t send your practice data or usage information to us, advertisers, or analytics services. You can choose to save sessions to <a href="#apple-health">Apple Health</a> or share details with us in a <a href="#support-emails">support email</a>.</p>
 
         <h2 id="information-we-do-not-collect" class="section-heading">Information We Do Not Collect</h2>
-        <p>During normal use, the App does <strong>not</strong> automatically collect, transmit, or share any of the following:</p>
+        <p>During normal use, the App doesn&rsquo;t automatically send any of the following to us or to third parties. You decide whether to save sessions to Apple Health.</p>
         <ul>
             <li>Personal identifiers (name, email address, phone number, or mailing address)</li>
             <li>Account credentials or login information</li>
@@ -55,106 +57,97 @@
             <li>Health or fitness data</li>
             <li>Photos, contacts, calendar, or other device content</li>
         </ul>
-        <p>The App contains no analytics SDKs, no advertising frameworks, and no third-party tracking code of any kind.</p>
+        <p>The App includes no analytics, advertising, or tracking software.</p>
 
         <h2 id="information-stored-on-your-device" class="section-heading">Information Stored on Your Device</h2>
-        <p>The App stores the following data locally on your device to provide its core functionality. This data is stored locally on your device unless you choose to include it in a support message or device backup.</p>
+        <p>You don&rsquo;t need an account or any personal details to use the App. You choose what to put in exercise names, practice set descriptions, and session labels.</p>
 
         <table>
             <thead>
                 <tr>
-                    <th>Data Type</th>
-                    <th>Purpose</th>
-                    <th>Storage Method</th>
+                    <th scope="col">What the App saves</th>
+                    <th scope="col">Why</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td>Exercises you create</td>
-                    <td>Save your custom timer configurations</td>
-                    <td>SwiftData (on-device database)</td>
+                    <td>Exercises, practice sets, and timer settings</td>
+                    <td>To use your setup again</td>
                 </tr>
                 <tr>
-                    <td>Practice sets</td>
-                    <td>Save grouped sequences of exercises</td>
-                    <td>SwiftData (on-device database)</td>
+                    <td>Session history and practice targets</td>
+                    <td>To show your progress in Stats</td>
                 </tr>
                 <tr>
-                    <td>Session history</td>
-                    <td>Record completed practice sessions for your statistics</td>
-                    <td>SwiftData (on-device database)</td>
+                    <td>Sound, display, and haptic settings, tutorial progress, and which items you keep on the free plan</td>
+                    <td>To remember your choices</td>
                 </tr>
                 <tr>
-                    <td>Practice targets</td>
-                    <td>Track your practice targets</td>
-                    <td>SwiftData (on-device database)</td>
+                    <td>The current session and any unsaved practice history</td>
+                    <td>To restore the timer if the App closes and try saving again</td>
                 </tr>
                 <tr>
-                    <td>App preferences</td>
-                    <td>Remember your settings and choices (theme, sounds, haptics, volumes, Quick Timer settings, tutorial progress, and which items you keep on the free plan)</td>
-                    <td>UserDefaults (on-device)</td>
+                    <td>Which sessions to save to Apple Health or remove from it</td>
+                    <td>To try again if Health is unavailable</td>
                 </tr>
                 <tr>
-                    <td>Session in progress</td>
-                    <td>Restore a timer session if the App closes, and keep practice history that could not be saved right away until it saves</td>
-                    <td>UserDefaults (on-device)</td>
-                </tr>
-                <tr>
-                    <td>Plus access record</td>
-                    <td>Keep Plus available when the App Store can&rsquo;t be reached: the purchased product, Apple&rsquo;s transaction identifiers, and purchase and expiration dates</td>
-                    <td>UserDefaults (on-device), signed with a random key kept in this device&rsquo;s Keychain</td>
+                    <td>Your Plus plan, Apple transaction IDs, and purchase and expiration dates</td>
+                    <td>To keep Plus available when you can&rsquo;t reach the App Store</td>
                 </tr>
             </tbody>
         </table>
 
-        <p>The App does not require you to enter personally identifying information. Some fields, such as exercise names, practice-set descriptions, and manual-session labels, are user-entered, so you control what you choose to save. Exercises and practice sets are identified internally by random UUIDs, not by any user account.</p>
+        <h2 id="apple-health" class="section-heading">Apple Health</h2>
+        <p>Saving to Apple Health is off by default. In version 1.1.0 and later, you can choose Mindful Minutes, a workout, or both for each exercise and for the Quick Timer.</p>
+        <p>The first time you turn on <strong>Save to Apple Health</strong>, the App asks for permission. It never reads your Health data or sends it to us.</p>
+        <p>The App saves each session&rsquo;s start and end times and any workout type you chose. It marks sessions you log by hand as manual entries. A session ID lets the App update or remove the right entry. Depending on your iCloud settings, Apple may sync these entries across devices.</p>
+        <p>To stop saving, turn off <strong>Save to Apple Health</strong> in the exercise or in Timer Options for the Quick Timer. To change permissions, open Health and tap your profile picture, then Apps &rarr; Cultivation Timer. Turning off access leaves existing entries in Health.</p>
+        <p>Before you delete a session, the App shows which Health entries it can remove. If you reset your statistics, you can keep your Health entries or remove the ones the App has permission to delete.</p>
 
         <h2 id="support-emails" class="section-heading">Support Emails</h2>
-        <p>If you contact us for support, we may receive your email address, the contents of your message, and any diagnostics you choose to include. For storage recovery support, the App may prepare an email with app version, bundle identifier, iOS version, and error diagnostics. We use support emails only to respond to your request and troubleshoot the issue.</p>
+        <p>When you email us, we receive your email address, your message, and any diagnostics you include. For help recovering data, the App may draft an email with its version and identifier, your iOS version, and error details. We use this information only to reply and help solve the problem.</p>
 
         <h2 id="in-app-purchases-and-subscriptions" class="section-heading">In-App Purchases and Subscriptions</h2>
-        <p>The App offers premium features through subscriptions and one-time purchases. All payment processing is handled entirely by Apple through the App Store. We do not receive, process, or store your payment information, credit card details, or Apple ID credentials. Apple may retain transaction records in accordance with their own data retention policies; we have no control over or access to that data. For information about how Apple handles purchase data, please refer to <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>.</p>
+        <p>Apple handles payments for subscriptions and one-time purchases through the App Store. We don&rsquo;t receive, process, or store your payment details or Apple ID credentials. Apple may keep transaction records under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">its privacy policy</a>. We can&rsquo;t access or control those records.</p>
 
         <h2 id="third-party-services" class="section-heading">Third-Party Services</h2>
-        <p>The App integrates with the following Apple platform service only:</p>
+        <p>The App uses the following Apple services.</p>
         <ul>
             <li><strong>Apple App Store / StoreKit:</strong> For processing in-app purchases and subscriptions.</li>
+            <li><strong>HealthKit</strong> lets you save your practice to <a href="#apple-health">Apple Health</a>.</li>
         </ul>
         <p>The App does not integrate with any third-party analytics, advertising, crash reporting, or social media services.</p>
 
-        <p><strong>Apple Platform Services:</strong> Apple may automatically collect certain diagnostic and performance data (such as crash reports and basic usage statistics) as part of the iOS platform and App Store services. This collection is governed by your device settings and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>, and is not initiated or controlled by us. We do not receive identifiable user data from these services.</p>
+        <p>Depending on your settings, Apple may collect crash reports, performance data, and basic usage statistics under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>. We don&rsquo;t control what Apple collects. The reports we receive from iOS and the App Store don&rsquo;t identify you.</p>
 
-        <p><strong>TestFlight Beta Versions:</strong> If you install a beta version of the App through Apple&rsquo;s TestFlight, your use of TestFlight is governed by Apple&rsquo;s terms and privacy policy. Crash reports and any feedback you choose to submit through TestFlight (which may include your email address and screenshots) are shared with us by Apple so we can investigate issues and improve the App. We use this information only for that purpose.</p>
+        <p>Apple&rsquo;s terms and privacy policy apply to beta versions you install through TestFlight. Apple sends us crash reports and any feedback you submit, which may include your email address and screenshots. We use this information only to investigate issues and improve the App.</p>
 
         <h2 id="device-permissions" class="section-heading">Device Permissions</h2>
-        <p>The App uses the following device capabilities:</p>
         <ul>
-            <li><strong>Background Audio:</strong> The App plays sounds (bells, chimes) during timer sessions and continues audio playback when the App is in the background. No audio is recorded. No microphone access is used.</li>
-            <li><strong>Haptic Feedback:</strong> The App uses the device&rsquo;s haptic engine to provide tactile feedback during timer events. This is processed entirely on-device.</li>
-            <li><strong>Live Activities:</strong> During a timer session, the App shows a Live Activity on the Lock Screen and in the Dynamic Island with the exercise or practice set name and the timer, so this information can be visible without unlocking your device. Depending on your devices and settings, Apple may also show it on a paired Apple Watch or on a Mac you use with your iPhone. The Live Activity is created and updated on your device; no push notification service is used. You can turn Live Activities off in iOS Settings &rarr; Cultivation Timer.</li>
+            <li>The App can play bells and chimes in the background. It doesn&rsquo;t use the microphone or record audio.</li>
+            <li>Your device can vibrate to signal timer events.</li>
+            <li>Live Activities can show your timer and the name of your exercise or practice set on the Lock Screen, in the Dynamic Island, or on your Apple Watch or Mac. You can turn off Live Activities for Cultivation Timer in your iPhone settings.</li>
         </ul>
-        <p>The App does not request access to your location, camera, microphone, contacts, calendar, photos, health data, or any other sensitive device capability.</p>
+        <p>The App asks for permission to save sessions to <a href="#apple-health">Apple Health</a> only if you turn that feature on. It does not request access to your location, camera, microphone, contacts, calendar, or photos.</p>
 
         <h2 id="data-retention-and-deletion" class="section-heading">Data Retention and Deletion</h2>
-        <p>All App data is stored locally on your device. You can delete your data at any time by:</p>
-        <ul>
-            <li>Deleting individual exercises, practice sets, or session records within the App.</li>
-            <li>Uninstalling the App, which removes its locally stored data. iOS may keep the random signing key for the Plus access record in this device&rsquo;s Keychain after the App is removed; the key contains no information about you, your practice, or your purchases, and the App reuses it if you reinstall.</li>
-        </ul>
-        <p>Because your practice data is not stored on our servers, there is no practice data for us to retain or delete on our end. Support emails are retained only as long as needed to respond to your request and maintain reasonable support records.</p>
-        <p>If you use iCloud Backup or local device backups (via Finder or iTunes), your backup may include App data stored on your device. These backups are governed by Apple&rsquo;s terms and privacy practices, not by us.</p>
+        <p>You can delete exercises, practice sets, and sessions in the App. If you delete an exercise, its history stays in Stats. Uninstalling the App removes its data from your device.</p>
+        <p>iOS may keep a random key in your device&rsquo;s Keychain. The App reuses it to verify Plus access if you reinstall. The key contains no information about you, your practice, or your purchases.</p>
+        <p>Sessions you saved to Apple Health may remain in the Health app after you uninstall Cultivation Timer. You can delete them there.</p>
+        <p>We don&rsquo;t store your practice data on our servers. We keep support emails only as long as needed to help you and maintain reasonable support records.</p>
+        <p>Backups you make with iCloud, Finder, or iTunes may include App data. Apple&rsquo;s terms and privacy practices apply to those backups.</p>
 
         <h2 id="childrens-privacy" class="section-heading">Children&rsquo;s Privacy</h2>
         <p>The App is not directed at children under the age of 13 (or the applicable age of digital consent in your jurisdiction). The App does not require personal information, and we do not knowingly collect personal information from children. If a child contacts us for support, we will use that message only to respond to the support request.</p>
 
         <h2 id="international-users" class="section-heading">International Users</h2>
-        <p>Because your practice data remains on your device, there is no cross-border transfer of that data by us. If you send us a support email, your email and any included diagnostics may be processed where our email provider operates.</p>
+        <p>We do not transfer your practice data across borders. If you send us a support email, your email and any included diagnostics may be processed where our email provider operates.</p>
 
         <h2 id="your-rights" class="section-heading">Your Rights</h2>
-        <p>Depending on your jurisdiction, you may have rights regarding your personal data under laws such as the GDPR (EU/EEA), CCPA/CPRA (California), or other applicable privacy regulations. Because your practice data resides on your device, you can manage most of it directly in the App:</p>
+        <p>Depending on your jurisdiction, you may have rights regarding your personal data under laws such as the GDPR (EU/EEA), CCPA/CPRA (California), or other applicable privacy regulations. You can manage most of your data directly in the App.</p>
         <ul>
-            <li><strong>Right to access:</strong> Your data is on your device and accessible to you at all times through the App.</li>
-            <li><strong>Right to deletion:</strong> You can delete your practice data at any time within the App or by uninstalling it.</li>
+            <li><strong>Right to access:</strong> You can view your practice history in Cultivation Timer. Sessions you save to Apple Health also appear in the Health app.</li>
+            <li><strong>Right to deletion:</strong> You can delete your practice data at any time within the App or by uninstalling it. You can also delete saved sessions in the Health app.</li>
             <li><strong>Right to portability:</strong> Your practice data resides on your device. iOS device backups may include your App data.</li>
             <li><strong>Right to opt out of tracking:</strong> The App performs no tracking of any kind.</li>
         </ul>
